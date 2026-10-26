@@ -1,6 +1,36 @@
 {
   "collections": [
     {
+      "id": "p_mvoishig480d29",
+      "kind": "playlist",
+      "title": "test",
+      "description": "",
+      "ownerId": "u_b123c9af9a38",
+      "gradient": "from-violet-500 via-purple-500 to-indigo-600",
+      "emoji": "🎧",
+      "coverUrl": null,
+      "trackIds": [
+        "s_mvdno77p39be66",
+        "s_mvdno77p9607f8"
+      ],
+      "createdAt": "2026-10-26T00:30:12.907Z"
+    },
+    {
+      "id": "p_mvdoirjn253fa0",
+      "kind": "playlist",
+      "title": "TestPlaylist",
+      "description": "",
+      "ownerId": "u_b123c9af9a38",
+      "gradient": "from-violet-500 via-purple-500 to-indigo-600",
+      "emoji": "🎧",
+      "coverUrl": null,
+      "trackIds": [
+        "s_mvc7yeombdddd9",
+        "s2"
+      ],
+      "createdAt": "2026-10-18T10:25:09.107Z"
+    },
+    {
       "id": "a_mvcarcm908e345",
       "kind": "album",
       "title": "Test",
@@ -26,7 +56,8 @@
       "coverUrl": null,
       "trackIds": [
         "s1",
-        "s3"
+        "s3",
+        "s_mves5wsq59d255"
       ],
       "createdAt": "2026-10-17T11:11:35.557Z"
     }

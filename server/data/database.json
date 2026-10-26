@@ -1245,6 +1245,21 @@
   ],
   "playlists": [
     {
+      "id": "p_mvom9mjh8ef85a",
+      "title": "amskhdb",
+      "description": "aKJSBFLK",
+      "gradient": "from-zinc-700 to-zinc-950",
+      "emoji": "🎧",
+      "likes": "0",
+      "coverUrl": "/covers/1792980339144-71800380-c80b-4ede-8e40-fed46cb3bc7f.gif",
+      "trackIds": [
+        "s_mvdno77pe6869b",
+        "s_mvdno77p2ec709",
+        "s_mvdno77p4db494"
+      ],
+      "createdAt": "2026-10-26T02:07:31.422Z"
+    },
+    {
       "id": "p_mvc7r1097ace60",
       "title": "Peak vcl Mấy con vợ biết j???",
       "description": "Peak ahhhh",
@@ -1254,7 +1269,8 @@
       "coverUrl": "/covers/1792231592486-ow ow ow.jpg",
       "trackIds": [
         "s4",
-        "s_mvdno77pa64254"
+        "s_mvdno77pa64254",
+        "s_mvdno77peac501"
       ],
       "ownerId": "u_e180ce1a095d",
       "ownerName": "Min",

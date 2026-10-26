@@ -34,7 +34,11 @@
       "provider": "email",
       "passwordHash": "fd5dca12227ed2ec22b140308af5269d:303072c83ebcd36cef10ecff87613b66f001730deb786e251d1f73cc26d94868bd6567b5fb6c7a91a29c8dea29e1485238acabde610700421665fd0a5f783130",
       "phone": null,
-      "createdAt": "2026-10-12T08:55:16.611Z"
+      "createdAt": "2026-10-12T08:55:16.611Z",
+      "followedArtists": [
+        "lady-gaga"
+      ],
+      "savedPlaylists": []
     },
     {
       "id": "u_admin000001",
